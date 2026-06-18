@@ -12,16 +12,16 @@
 
   function tick() {
     if (progress < 100) {
-      let inc = progress > 80 ? Math.random() * 0.4 : Math.random() * 2 + 0.8;
+      let inc = progress > 80 ? Math.random() * 2 : Math.random() * 3 + 1;
       progress = Math.min(progress + inc, 100);
       bar.style.width = progress + "%";
       counter.textContent = Math.floor(progress) + "%";
       let delay =
-        progress > 80 ? 120 + Math.random() * 150 : 25 + Math.random() * 40;
+        progress > 80 ? 120 + Math.random() * 50 : 20 + Math.random() * 20;
       setTimeout(tick, delay);
     } else {
       counter.textContent = "SITE READY";
-      setTimeout(dismiss, 600);
+      setTimeout(dismiss, 300);
     }
   }
 
