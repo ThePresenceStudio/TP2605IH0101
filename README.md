@@ -2,7 +2,7 @@
 ### Official Website · Designed & Developed with Precision by 
 ### [The Presence](https://thepresence.io/)
 <div>
-    <img src="./assets/thepresence.png" width="8%">
+    <img src="https://github.com/ThePresenceStudio/TP2605IH0101/blob/master/assets/ThePresence.png" width="8%">
 </div>
 
 ---
